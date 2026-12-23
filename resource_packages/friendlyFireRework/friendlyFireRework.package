@@ -1,0 +1,11 @@
+mod = [
+	"friendlyFireRework"
+]
+
+package = [
+	"resource_packages/friendlyFireRework/friendlyFireRework"
+]
+
+lua = [
+	"scripts/mods/friendlyFireRework/*"
+]
